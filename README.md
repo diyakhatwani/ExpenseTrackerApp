@@ -39,13 +39,13 @@ The application includes several UI enhancements to improve user experience:
 - Separate Add Expense and View Records sections
 - Improved card layout for expense records
 
-## Screenshots
+
 
 ### Add Expense Screen
-![Add Expense](screenshots/1.png)
+![Add Expense](Screenshot/1.png)
 
 ### View Records Screen
-![View Records](screenshots/2.png)
+![View Records](Screenshot/2.png)
 
 ## Conclusion
 
